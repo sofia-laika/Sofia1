@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yume Sushi</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+    *{
+        box-sizing: border-box;
+    }
+    body{
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .navbar{
+        display: flex;
+        flex-flow: row wrap;
+        height: 100px;
+        justify-content: center;
+        align-items: center;
+        background-color: hwb(309 1% 92%);
+        position: fixed;
+        width: 100%;
+    }
+    .logo{
+        flex: 20%;
+        text-align: left;
+        color: hwb(0 16% 5%);
+        font-size: 24px;
+        margin-left: 10%;
+        font-family: "Libertinus Sans", sans-serif;
+        font-weight: 400;
+    }
+    .menu{
+        flex: 70%;
+        text-align: right;
+        padding: 20px;
+    }
+    .menu a{
+        color: #ff0000;
+        text-decoration: none;
+        font-size: 20px;
+        padding: 20px 16;
+    }
+    .menu a:hover{
+        color: aliceblue;
+        border-top: 4px solid white;
+    }
+    #botao{
+        background-color: hsl(27, 100%, 50%);
+        padding: 10px 25px;
+        color: white;
+        border-radius: 7px;
+        margin-right: 10%;
+        margin-left: 5%;
+    }
+    #botao:hover{
+        border: none;
+        background-color: antiquewhite;
+        color: hsl(18, 100%, 50%);
+    }
+    .hamburguer{
+        display: none;
+        font-size: 32px;
+        color: hsl(21, 82%, 56%);
+        cursor: pointer;
+        margin-right: 10%;
+    }
+    @media (max-width: 768px){
+        .hamburguer{
+            display:block;
+        }
+        .menu{
+            display: none;
+            flex-direction: column;
+            background-color: black;
+            position: absolute;
+            top: 100px;
+            right: 0;
+            width: 100%;
+            text-align: center;
+        }
+        .menu.show{
+            display: flex;
+        }
+        .menu.a{
+            padding: 15px 0;
+            padding: block;
+            border-top: 1px solid orangered;
+        }
+        #botao{
+            margin: 10px auto;
+            display: inline-block;
+        }
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Yume Sushi</h1>
+        </div>
+         <div class="hamburguer" id="hamburguer">&#9776;</div>
+        <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="#">Sobre Nós</a>
+        <a href="#">Cardápio</a>
+        <a href="#" id="botao">Fale Conosco</a>
+        </div>
+    </nav>
+    <header>
+        <div class="linha-cabecalho">
+            <h2>O melhor restaurante</h2>
+            <h2>Yumi Sushi</h2>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id quis voluptatibus nesciunt repellat eius praesentium, mollitia itaque iusto saepe perspiciatis architecto hic animi, quibusdam obcaecati. Quisquam, non! Quos, ipsam nobis!</p>
+           <a href="" class="botao-contato">Faça seu pedido</a>
+        </div>
+        <div class="imgcabecalho">
+            <img src="sushi.webp" style="max-width: 100%;">
+        </div>
+    </header>
+    <footer>
+        <div class="footer-content">
+           <div  class="footer-section contact">
+                <h2>Contato</h2>
+                <p><strong>Endereço:</strong>Rua Exemplo: 123, Caxias do Sul , RS</p>
+                 <p><strong>Telefone:</strong>(54) 3223-3223</p>
+                 <p><strong>E-mail:</strong>contato@email.com</p>
+            </div>
+            <div  class="footer-section contact">
+                <h2>Horário de Funcionamento</h2>
+                <p>Segunda à sexta : 11:00 - 22:00</p>
+                 <p>Sábado: 12:00 - 23:00</p>
+                 <p>Domingo: 12:00 - 21:00</p>
+            </div>
+             <div class="footer-section contact">
+                <h2>Siga-nos</h2>
+                <a href=""><img src="" alt=""></a>
+                <a href=""><img src="" alt=""></a>
+                <a href=""><img src="" alt=""></a>
+            </div>
+             <div class="footer-section map">
+                <h2>Localização</h2>
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d78825.42022039807!2d-51.30073359957713!3d-29.175740876589717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951ea3200efac6ed%3A0x7cd369232232c419!2sSenac%20Caxias%20do%20Sul!5e0!3m2!1spt-BR!2sbr!4v1755893043544!5m2!1spt-BR!2sbr" width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+            </div>
+            <div class="footer-buttom">
+                <p>&copy; 2025 Yume Sushi. Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
